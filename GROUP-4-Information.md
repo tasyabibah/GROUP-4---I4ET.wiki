@@ -10,9 +10,8 @@
 * Required Sensors:
   1. Capacitance level sensor
   2. Alarm sensor
-  3. Arduino
-  4. LCD Display Module
-  5. 2 Servo (as valves)
-  6. 3-ways connector (small plastic pipe/hose)
-  7. pump (optional)
-  8. a normal/ball valve (optional) 
+  3. LCD Display Module
+  4. Buzzer
+  5. 2 Servo as valves (optional)
+  6. pump (optional)
+  7. a normal/ball valve (optional) 
